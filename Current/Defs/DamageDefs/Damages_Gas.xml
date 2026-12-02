@@ -8,7 +8,7 @@
     <DamageDef>
         <defName>FCP_Hallucinogen_Gas</defName>
         <label>hallucinogen gas</label>
-        <workerClass>DamageWorker_AddInjury</workerClass>
+        <workerClass>FCP.Core.DamageWorker_AddExposure</workerClass>
         <externalViolence>false</externalViolence>
         <deathMessage>{0} succumbed to hallucinogenic gas poisoning.</deathMessage>
         <additionalHediffs>
@@ -44,7 +44,7 @@
     <DamageDef>
         <defName>FCP_Cryo</defName>
         <label>cryogenic freeze</label>
-        <workerClass>DamageWorker_AddInjury</workerClass>
+        <workerClass>FCP.Core.DamageWorker_AddExposure</workerClass>
         <externalViolence>false</externalViolence>
         <deathMessage>{0} was frozen to death.</deathMessage>
         <additionalHediffs>
@@ -63,7 +63,7 @@
     <DamageDef>
         <defName>FCP_Bio_Gas</defName>
         <label>bio-weapon gas</label>
-        <workerClass>DamageWorker_AddInjury</workerClass>
+        <workerClass>FCP.Core.DamageWorker_AddExposure</workerClass>
         <externalViolence>false</externalViolence>
         <deathMessage>{0} died from biological weapon exposure.</deathMessage>
         <additionalHediffs>
@@ -96,7 +96,7 @@
     <DamageDef>
         <defName>FCP_Radiation</defName>
         <label>radiation</label>
-        <workerClass>DamageWorker_AddInjury</workerClass>
+        <workerClass>FCP.Core.DamageWorker_AddExposure</workerClass>
         <externalViolence>false</externalViolence>
         <deathMessage>{0} succumbed to radiation poisoning.</deathMessage>
         <additionalHediffs>

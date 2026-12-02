@@ -16,6 +16,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_25mmGrenadeLauncher</li>
@@ -95,6 +96,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_GrenadeMachineGun</li>
@@ -200,6 +202,7 @@
         <equippedAngleOffset>45</equippedAngleOffset>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_MissileLauncher</li>
@@ -283,6 +286,7 @@
         <equippedAngleOffset>45</equippedAngleOffset>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_RockwellBigBazooka</li>
@@ -366,6 +370,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_FatMan</li>
@@ -475,6 +480,7 @@
         <soundInteract>Interact_Rifle</soundInteract>
         <smeltable>false</smeltable>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_AutoCannon</li>

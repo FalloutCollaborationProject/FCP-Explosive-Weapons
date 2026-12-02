@@ -816,6 +816,7 @@
         <label>tincan grenades</label>
         <description>A crude explosive fashioned from a tin can, gunpowder, and scrap metal. When detonated, the can shatters into jagged shrapnel. Cheap and effective, though unreliable. A staple among wasteland raiders and desperate settlers.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>3</Crafting>
             </skillRequirements>
@@ -889,6 +890,7 @@
         <label>piggybank grenades</label>
         <description>An improvised grenade made from a ceramic piggybank filled with explosives and pre-war coins. The coins become deadly projectiles when the device detonates. Wasteland ingenuity at its finest, turning pocket change into shrapnel.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -963,6 +965,7 @@
         <label>pipebombs</label>
         <description>A simple explosive device constructed from a sealed pipe filled with gunpowder or other propellants. The metal casing becomes deadly shrapnel. Easy to manufacture and devastatingly effective. A favorite among wasteland insurgents.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -1036,6 +1039,7 @@
         <label>baseball grenades</label>
         <description>A pre-war baseball gutted and packed with explosives and nails. Throws like the real thing, but explodes on impact. Popular with wasteland gangs for its ease of use and the ironic nostalgia of weaponizing America's pastime.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>3</Crafting>
             </skillRequirements>
@@ -1109,6 +1113,7 @@
         <label>MFC grenades</label>
         <description>A repurposed microfusion cell rigged to overload and detonate. When the containment fails, it releases a burst of plasma energy. Dangerous to construct, but effective. Wastelanders with technical know-how can turn depleted energy cells into deadly weapons.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>6</Crafting>
             </skillRequirements>
@@ -1182,6 +1187,7 @@
         <label>molotov cocktails</label>
         <description>A glass bottle filled with flammable liquid and a burning cloth wick. Simple, cheap, and terrifyingly effective at spreading fire. The weapon of choice for rioters, revolutionaries, and desperate wastelanders throughout history.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>2</Crafting>
             </skillRequirements>
@@ -1255,6 +1261,7 @@
         <label>mininukes</label>
         <description>A small tactical nuclear explosive, small enough to be thrown by hand but powerful enough to level buildings. Highly radioactive and extraordinarily dangerous. Few wastelanders have the resources or insanity to manufacture these.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>10</Crafting>
             </skillRequirements>
@@ -1331,6 +1338,7 @@
         <label>boombug grenades</label>
         <description>A container of captured boombugs: mutated insects with volatile explosive sacs. When released, they swarm toward heat sources and detonate on contact. Difficult to control but devastating when used correctly. Handle with extreme caution.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>5</Crafting>
             </skillRequirements>
